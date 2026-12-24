@@ -3,6 +3,12 @@
 I'm a mechanical engineering student at UC Berkeley with an EECS minor. My work spans robotics, assistive hardware, embedded systems, simulation and human-machine interfaces.
 
 ## Selected work
+### CalSol | Structural design
+Redesigned a pedal-box mount to address mounting-hole shear, adding mounting points and reducing weight. Used FEA for eccentric and 2 kN loads; also worked on rear-suspension analysis and a strain-gauge system to validate structural simulations.
+
+![Earlier CalSol pedal-box mount model](CalSol-pedal-box-earlier-model.jpg)
+*An earlier pedal-box mount model, shared by Parker Wong; not the later installation.*
+
 
 ### [EMG Arm](https://github.com/maxwellarmstrong/NCL_emg_control)
 A 3D robotic-arm simulator exploring manual, simulated and EMG-based control. The project uses Rust and WebAssembly and supports a Cyton board.
