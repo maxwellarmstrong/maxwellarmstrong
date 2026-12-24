@@ -1,17 +1,23 @@
-## Hi there 👋
+# Maxwell Armstrong
 
-<!--
-**maxwellarmstrong/maxwellarmstrong** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a mechanical engineering student at UC Berkeley with an EECS minor. My work spans robotics, assistive hardware, embedded systems, simulation and human-machine interfaces.
 
-Here are some ideas to get you started:
+## Selected work
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-Hi everyone, my name is Maxwell Armstrong and I currently know nothing about Git or github, but mark my words I will become the best coder github has ever seen. If you need any help with you projects hmu in a few months when I become a pro. - 3/30/25. 😮‍💨
+### [EMG Arm](https://github.com/maxwellarmstrong/NCL_emg_control)
+A 3D robotic-arm simulator exploring manual, simulated and EMG-based control. The project uses Rust and WebAssembly and supports a Cyton board.
+
+### [From Hand to HexFellow](https://github.com/maxwellarmstrong/c106a-group16-website)
+A Berkeley EECS C106A team project using handheld UMI data collection, trajectory filtering and retargeting, and physical replay on the HexFellow.
+
+### LifeGuide AI
+Assistive smart-glasses prototypes for people with visual impairments, combining stereo vision with haptic and audio cues for navigation. My work includes embedded hardware, PCB design, haptic encoding and firmware.
+
+### Neurotech acoustic tweezers
+An ultrasonic phased-array platform for acoustic levitation and particle manipulation, including acoustic simulation, driver electronics and testing.
+
+### Eagleman vest
+Firmware and vibrotactile feedback work for a sensory vest.
+
+### Quantitative research
+Stock paper-accounting and simulation research using publicly available market data. The paper test does not place brokerage orders.
