@@ -1,4 +1,5 @@
 # Maxwell Armstrong
+[Explore the portfolio and Surveyor simulation](https://maxwellarmstrong.github.io/)
 
 I'm a mechanical engineering student at UC Berkeley with an EECS minor. My work spans robotics, assistive hardware, embedded systems, simulation and human-machine interfaces.
 
